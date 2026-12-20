@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "US Treasury Securities Outstanding at Year-End, 1953–2001, from the Monthly Statement of the Public Debt"
+version: "1.0"
+doi: 10.5281/zenodo.25438098
+authors:
+  - name: "MarketSince"
+    website: "https://marketsince.com/"
+    email: "help@marketsince.com"
+url: "https://marketsince.com/treasury-securities/"
+license: CC-BY-4.0
+abstract: >-
+  Every marketable US Treasury security (bills, certificates of indebtedness, notes,
+  bonds, inflation-indexed notes and bonds) outstanding at the end of each year,
+  1953-2001, as listed in Treasury's December Monthly Statement of the Public Debt,
+  transcribed line by line from the printed statements and checked against each
+  statement's own printed subtotals and totals: 8,319 rows from 49 December statements,
+  with title, coupon, issue, call and maturity dates, and amounts issued, retired and
+  outstanding as printed and in dollars. The monthly statements of 1961-1978 are on the
+  live site, not in this file. Live version: https://marketsince.com/treasury-securities/
+keywords:
+  - Treasury securities
+  - public debt
+  - Monthly Statement of the Public Debt
+  - Treasury bills
+  - Treasury notes
+  - Treasury bonds
+  - government debt
+  - fixed income
+  - economic history
+  - United States
