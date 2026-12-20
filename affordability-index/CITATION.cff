@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "MarketSince Affordability Index, 1950–2025"
+version: "2025.1"
+authors:
+  - name: "MarketSince"
+    website: "https://marketsince.com/"
+    email: "help@marketsince.com"
+url: "https://marketsince.com/affordability-index/"
+license: CC-BY-4.0
+abstract: >-
+  Yearly share of one US factory worker's pay (BLS average hourly earnings of
+  production workers in manufacturing x 2,000 hours) taken by a one-wage family's
+  housing (mortgage on the median new home), a fixed grocery basket, home energy,
+  healthcare, transportation, clothing and federal taxes after credits, 1950-2025,
+  with each part in dollars and in hours of work. Live version and charts:
+  https://marketsince.com/affordability-index/
+keywords:
+  - affordability
+  - cost of living
+  - housing affordability
+  - wages
+  - manufacturing wages
+  - household expenditure
+  - consumer expenditure survey
+  - mortgage rates
+  - economic history
+  - United States
+doi: 10.5281/zenodo.25436451
