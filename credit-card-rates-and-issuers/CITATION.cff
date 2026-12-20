@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "US Credit Card Interest Rates & Top-15 Issuer Summary, 1972–2026"
+version: "2026.1"
+doi: 10.5281/zenodo.25454755
+authors:
+  - name: "MarketSince"
+    website: "https://marketsince.com/"
+    email: "help@marketsince.com"
+url: "https://marketsince.com/credit-card-rates/"
+license: CC-BY-4.0
+abstract: >-
+  101 US credit card series in one long-format file: the Federal Reserve's average
+  commercial bank credit card rate (all accounts, 1972-2026, with the November 1994
+  survey break) and the rate on accounts charged interest; revolving consumer credit;
+  bank card loans; card delinquency and charge-off rates; card rate minus the fed funds
+  rate, the real card rate and estimated card interest per household (computed); and,
+  from bank call reports, card loans, yield, net charge-off rate and delinquency rate for
+  the 15 biggest US card banks and 5 former leaders, plus the all-bank card yield and the
+  top-15 share of card loans. Live versions and charts:
+  https://marketsince.com/credit-card-rates/ and https://marketsince.com/credit-card-issuers/
+keywords:
+  - credit cards
+  - interest rates
+  - APR
+  - consumer credit
+  - revolving credit
+  - delinquency
+  - charge-offs
+  - bank call reports
+  - banking
+  - economic history
+  - United States
