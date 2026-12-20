@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "US Historical Everyday Prices & Purchasing Power, 1890–2026"
+version: "2026.1"
+doi: 10.5281/zenodo.25438090
+date-released: "2026-12-19"
+authors:
+  - name: "MarketSince"
+    website: "https://marketsince.com/"
+    email: "help@marketsince.com"
+url: "https://marketsince.com/prices/"
+license: CC-BY-4.0
+abstract: >-
+  Yearly US prices of everyday items, 1890-2026, in dollars of each year: white
+  bread, eggs, milk, butter, coffee, beef, regular gasoline, the first-class
+  stamp, the federal minimum wage, factory workers' average hourly pay, the
+  median new-home price (with the census median home value 1940-2000) and gold,
+  alongside the BLS Consumer Price Index (CPI-U), yearly inflation and what $1 of
+  each year buys in November 2026. Sources: BLS, EIA, USPS, US Department of
+  Labor, Census Bureau, US law and the World Bank. A companion table names the
+  source and how each year's value is formed. Live version:
+  https://marketsince.com/prices/ and https://marketsince.com/inflation/
+keywords:
+  - prices
+  - cost of living
+  - purchasing power
+  - inflation
+  - consumer price index
+  - food prices
+  - gasoline prices
+  - wages
+  - minimum wage
+  - home prices
+  - gold price
+  - economic history
+  - United States
