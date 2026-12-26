@@ -13,6 +13,19 @@ sources, known limits and a data dictionary, and a `CITATION.cff`.
 
 Also on [Hugging Face](https://huggingface.co/marketsince) and [Kaggle](https://www.kaggle.com/marketsince).
 
+## Live Flagship Hubs & Open Public-Domain CSVs
+
+Every public-domain agency series on MarketSince includes interactive SVG charts, embeddable iframes (`/embed/...`), and direct 1-click CSV downloads (`/series/*.csv`, no login required):
+
+- [US Inflation Calculator (1774–2026)](https://marketsince.com/inflation/) & [Inflation Rate by Year](https://marketsince.com/inflation-rate/)
+- [US Effective Tariff Rates (1891–2025)](https://marketsince.com/us-tariff-rates/)
+- [US 30-Year Fixed Mortgage Rates (1948–2026)](https://marketsince.com/mortgage-rates/)
+- [Gold Price History (1792–2026)](https://marketsince.com/gold/) & [Silver Price History (1833–2026)](https://marketsince.com/silver/)
+- [WTI Crude Oil Price History (1890–2026)](https://marketsince.com/oil/)
+- [Federal Funds Rate (1954–2026)](https://marketsince.com/fed-funds-rate/) & [10-Year Treasury Yield (1953–2026)](https://marketsince.com/10-year-treasury-yield/)
+- [US National Debt by Year (1790–2026)](https://marketsince.com/national-debt/)
+- [MarketSince Open Datasets & Zenodo DOIs](https://marketsince.com/open-datasets/)
+
 ## Using the data
 
 Credit MarketSince and link the dataset's live page or DOI. The underlying US government figures are public domain;
