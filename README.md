@@ -17,6 +17,7 @@ Also on [Hugging Face](https://huggingface.co/marketsince) and [Kaggle](https://
 
 Every public-domain agency series on MarketSince includes interactive SVG charts, embeddable iframes (`/embed/...`), and direct 1-click CSV downloads (`/series/*.csv`, no login required):
 
+- [Affordability Index (1950–2025)](https://marketsince.com/affordability-index/)
 - [US Inflation Calculator (1774–2026)](https://marketsince.com/inflation/) & [Inflation Rate by Year](https://marketsince.com/inflation-rate/)
 - [US Effective Tariff Rates (1891–2025)](https://marketsince.com/us-tariff-rates/)
 - [US 30-Year Fixed Mortgage Rates (1948–2026)](https://marketsince.com/mortgage-rates/)
